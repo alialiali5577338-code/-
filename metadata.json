@@ -1,0 +1,6 @@
+{
+  "name": "ریتا (RITA)",
+  "description": "پیام‌رسان خصوصی، تماس صوتی و ارتباط آنلاین امن به زبان فارسی با پشتیبانی از Arianet BaaS",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

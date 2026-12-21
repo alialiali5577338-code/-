@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ریتا</string>
+    <string name="app_name_en">RITA</string>
+    <string name="app_tagline">ارتباط امن، خصوصی و شفاف</string>
+
+    <!-- Notification Channels -->
+    <string name="notif_channel_messages">پیام‌های خصوصی</string>
+    <string name="notif_channel_calls">تماس‌های صوتی</string>
+    <string name="notif_channel_security">هشدارهای امنیتی و حساب</string>
+
+    <!-- Common -->
+    <string name="action_back">بازگشت</string>
+    <string name="action_retry">تلاش مجدد</string>
+    <string name="action_cancel">انصراف</string>
+    <string name="action_save">ذخیره</string>
+    <string name="action_copy">کپی شماره</string>
+    <string name="copied_to_clipboard">شماره در حافظه کپی شد</string>
+    <string name="action_confirm">تأیید</string>
+    <string name="action_close">بستن</string>
+    <string name="action_search">جستجو</string>
+    <string name="loading_default">لطفاً صبر کنید...</string>
+
+    <!-- Support -->
+    <string name="support_imo_title">پشتیبانی ایمو</string>
+    <string name="support_imo_number">0705856132</string>
+    <string name="support_direct_title">تماس مستقیم و واتساپ</string>
+    <string name="support_direct_number">09107677699</string>
+
+    <!-- About -->
+    <string name="about_app_label">نام برنامه: ریتا (RITA)</string>
+    <string name="about_creator_label">سازنده: شیرعلی اکبری</string>
+    <string name="about_location_label">ولایت غور، ولسوالی تیوره، قریه سرپنک</string>
+</resources>
